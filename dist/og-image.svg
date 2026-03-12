@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Vesnina wellness preview">
+  <defs>
+    <linearGradient id="bg-main" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e7fbf2" />
+      <stop offset="55%" stop-color="#d5f2e7" />
+      <stop offset="100%" stop-color="#c4ebdf" />
+    </linearGradient>
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1dc17a" />
+      <stop offset="100%" stop-color="#0f6f73" />
+    </linearGradient>
+    <filter id="card-shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0f4f57" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg-main)" />
+  <circle cx="1030" cy="120" r="190" fill="#bde7d6" opacity="0.45" />
+  <circle cx="150" cy="560" r="170" fill="#d9f5e9" opacity="0.8" />
+
+  <g transform="translate(96,98)" filter="url(#card-shadow)">
+    <rect x="0" y="0" width="1008" height="434" rx="42" fill="#ffffff" opacity="0.94" />
+  </g>
+
+  <g transform="translate(160,170)">
+    <rect x="0" y="0" width="180" height="180" rx="54" fill="url(#card-grad)" />
+    <path d="M90 46 L90 134 M46 90 L134 90" stroke="#ffffff" stroke-width="16" stroke-linecap="round" />
+    <path d="M124 34 C143 37 156 51 160 70 C140 67 127 52 124 34 Z" fill="#89f2be" />
+  </g>
+
+  <text x="390" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="88" font-weight="700" fill="#0f5d5b" letter-spacing="1">
+    Vesnina
+  </text>
+  <text x="390" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="600" fill="#17806f" letter-spacing="2">
+    Health Questionnaire
+  </text>
+  <text x="390" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="500" fill="#2b6f67">
+    Personal wellness form and consultation
+  </text>
+</svg>
